@@ -9,7 +9,7 @@
 ![Installable web app](https://img.shields.io/badge/PWA-installable-lightgrey)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/Conjugar?style=flat&logo=github&color=yellow)](https://github.com/kreaton/Conjugar/stargazers)
 
-⭐ If Conjugar helps you with your Spanish, [star it on GitHub](https://github.com/kreaton/Conjugar). It's free, it's made by one developer, and stars are how other people find it.
+⭐ If Conjugar helps you with your Spanish, [star it on GitHub](https://github.com/kreaton/Conjugar). It's free, it's made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![Conjugar: every Spanish verb, every tense, with the irregular forms in red](images/banner.png)
 
